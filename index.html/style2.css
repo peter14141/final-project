@@ -1,0 +1,73 @@
+```css
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Drawer */
+.drawer {
+    position: fixed;
+    left: -220px;
+    top: 0;
+    height: 100vh;
+    width: 220px;
+    background-color: #234e70;
+    transition: left 0.5s ease;
+    z-index: 10;
+}
+
+/* Hide the checkbox */
+#menu-toggle {
+    display: none;
+}
+
+/* Arrow button */
+.arrow {
+    position: absolute;
+    left: 220px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #234e70;
+    color: white;
+    padding: 15px 10px;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Navigation links */
+.menu {
+    padding-top: 60px;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+/* Pseudoclass */
+.menu a:hover {
+    background-color: #39739d;
+    color: yellow;
+}
+
+/* Open drawer */
+#menu-toggle:checked ~ .menu {
+    display: block;
+}
+
+.drawer:has(#menu-toggle:checked) {
+    left: 0;
+}
+
+.drawer:has(#menu-toggle:checked) .arrow {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+/* Page content */
+main {
+    margin-left: 40px;
+    padding: 30px;
+}
+```

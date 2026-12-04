@@ -1,0 +1,42 @@
+```css
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fc;
+    color: #222;
+    margin: 20px;
+}
+
+nav {
+    background-color: #234e70;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* Pseudoclasses */
+nav a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+nav a:focus {
+    outline: 2px solid orange;
+}
+
+h1 {
+    color: #234e70;
+}
+
+/* Combinator */
+nav a:first-child {
+    font-weight: bold;
+}
+
+h2 {
+    color: #39739d;
+}
+```
